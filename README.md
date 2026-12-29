@@ -1,6 +1,6 @@
 # Topology
 
-This is a personal study space for revisiting topology from the ground up. I enjoy pure mathematics and wanted to come back to topics I have always liked—working through the definitions, proofs, and exercises carefully.
+This is a personal study space for revisiting topology from the ground up. I enjoy pure mathematics and wanted to come back to topics I have always liked, working through the definitions, proofs, and exercises carefully.
 
 The goal is to cover the entire book, from general topology through algebraic topology.
 
