@@ -2,5 +2,17 @@
 Topology_ Pearson New International Edition 2nd ed -- Munkres, James R_ -- Pearson custom library, 2nd edition.pdf
 *Munkres*.pdf
 
-# Temporary/scratch files (e.g., extracted textbook text)
+# Section/chapter summaries (keep local-only on this public repo)
+**/summaries/
+
+# Temporary/scratch files
 tmp/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

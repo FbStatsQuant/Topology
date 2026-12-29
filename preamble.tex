@@ -1,0 +1,79 @@
+% Shared preamble for Topology study notes and exercise solutions.
+% Usage from <Chapter>/problems/*.tex or <Chapter>/summaries/*.tex:
+%   \documentclass[11pt]{article}
+%   \input{../../preamble}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{framed}
+\usepackage[
+  colorlinks=true,
+  linkcolor=blue!55!black,
+  urlcolor=blue!55!black,
+  citecolor=blue!55!black
+]{hyperref}
+
+% Spacing and layout
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlist{itemsep=3pt, topsep=4pt}
+
+% Theorem environments (numbered and unnumbered for matching Munkres numbering)
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem*{theorem*}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem*{lemma*}{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem*{proposition*}{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{corollary*}{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem*{definition*}{Definition}
+\newtheorem{example}{Example}
+\newtheorem*{example*}{Example}
+\newtheorem*{nonexample*}{Non-example}
+
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+% Clean breakable problem and strategy environments (works on minimal TinyTeX)
+\definecolor{shadecolor}{gray}{0.95}
+\definecolor{ideabar}{RGB}{45, 85, 140}
+
+\newenvironment{problem}[1][]{%
+  \begin{shaded}%
+  \if\relax\detokenize{#1}\relax\else
+    \textbf{#1.}\quad
+  \fi
+}{%
+  \end{shaded}%
+}
+
+\newenvironment{idea}[1][Idea]{%
+  \def\FrameCommand{{\color{ideabar}\vrule width 2.5pt}\hspace{8pt}}%
+  \MakeFramed{\advance\hsize-\width \FrameRestore}%
+  \textbf{\color{ideabar}#1.}\quad
+}{%
+  \endMakeFramed
+}
+
+% Standard number sets and topology notation
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\T}{\mathcal{T}}
+\newcommand{\B}{\mathcal{B}}
+\DeclareMathOperator{\Int}{Int}
+\DeclareMathOperator{\Bd}{Bd}
+\DeclareMathOperator{\id}{id}
